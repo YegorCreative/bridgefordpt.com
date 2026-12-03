@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bridgeford Physical Therapy | Mobile PT in Minneapolis–St. Paul</title>
+  <title>Bridgeford Physical Therapy | Mobile PT in the Twin Cities</title>
   <meta name="description"
     content="Physical therapy in Plymouth, MN, inside F45 Training. One-hour, one-on-one sessions with a Doctor of Physical Therapy, plus mobile visits across the Twin Cities.">
   <meta name="keywords"
@@ -18,14 +18,14 @@
   <!-- Open Graph / Social Media Meta Tags -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bridgefordpt.com">
-  <meta property="og:title" content="Bridgeford Physical Therapy | Mobile PT in Minneapolis–St. Paul">
+  <meta property="og:title" content="Bridgeford Physical Therapy | Mobile PT in the Twin Cities">
   <meta property="og:description"
     content="Physical therapy in Plymouth, MN, inside F45 Training. One-hour, one-on-one sessions with a Doctor of Physical Therapy, plus mobile visits across the Twin Cities.">
   <meta property="og:image" content="https://bridgefordpt.com/img/image.png">
 
   <!-- Twitter Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bridgeford Physical Therapy | Mobile PT in Minneapolis–St. Paul">
+  <meta name="twitter:title" content="Bridgeford Physical Therapy | Mobile PT in the Twin Cities">
   <meta name="twitter:description"
     content="Physical therapy in Plymouth, MN, inside F45 Training. One-hour, one-on-one sessions with a Doctor of Physical Therapy, plus mobile visits across the Twin Cities.">
   <meta name="twitter:image" content="https://bridgefordpt.com/img/image.png">
@@ -48,13 +48,10 @@
         "addressCountry": "US"
       },
       "priceRange": "$$",
-      "areaServed": [
-        {"@type": "Place", "name": "Minneapolis"},
-        {"@type": "Place", "name": "St Paul"},
-        {"@type": "Place", "name": "Edina"},
-        {"@type": "Place", "name": "Bloomington"},
-        {"@type": "Place", "name": "Minnetonka"}
-      ],
+      "areaServed": {
+        "@type": "Place",
+        "name": "Twin Cities area"
+      },
       "serviceType": [
         "Mobile Physical Therapy",
         "Sports Injury Rehabilitation",
@@ -101,8 +98,8 @@
       <li><a href="#benefits">Benefits</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact">Contact</a></li>
       <li><a href="#ask-the-doctor">Ask the Doctor</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
   <!-- Hero Section -->
@@ -166,8 +163,10 @@
               <li>Progressive Exercise &amp; Movement Programming</li>
             </ul>
             <h3>Certifications</h3>
-            <!-- TODO: Mitchell needs to supply certification names. Do not list credentials until he confirms them. -->
-            <p class="bpt-todo">TODO: Certification names needed from Mitchell.</p>
+            <ul class="credentials">
+              <li>Doctor of Physical Therapy</li>
+              <li>Certification in Dry Needling</li>
+            </ul>
             <p class="trust-line">Trusted by athletes, active adults, and growing families seeking confident movement
               and lasting relief—Dr. Mitchell Bridgeford helps you return stronger, healthier, and more resilient.</p>
           </div>
@@ -268,7 +267,7 @@
               <tr>
                 <th scope="row">Paying for care</th>
                 <td><span class="bpt-comparison-mark bpt-comparison-mark-muted" aria-hidden="true">✕</span><span class="bpt-sr-only">Typical clinic: </span>Payment and insurance options vary by clinic.</td>
-                <td><span class="bpt-comparison-mark" aria-hidden="true">✓</span><span class="bpt-sr-only">Bridgeford Physical Therapy: </span>CareCredit and HSA/FSA cards accepted. <!-- TODO: Mitchell needs to confirm insurance wording before it is added here. --></td>
+                <td><span class="bpt-comparison-mark" aria-hidden="true">✓</span><span class="bpt-sr-only">Bridgeford Physical Therapy: </span>We do not accept insurance. We accept all forms of out-of-pocket payment, as well as HSA, FSA, and CareCredit.</td>
               </tr>
               <tr>
                 <th scope="row">After you feel better</th>
@@ -288,22 +287,7 @@
     <section id="patient-videos" class="bpt-videos" aria-labelledby="patient-videos-heading">
       <div class="container">
         <h2 id="patient-videos-heading">Hear From Our Patients</h2>
-        <p>Short patient videos will be added here only after a signed media release is on file. Nothing is published in these spaces yet.</p>
-        <!-- TODO: Add 2–3 patient video URLs only after signed media releases are confirmed. Do not imply permission before then. -->
-        <div class="bpt-video-grid">
-          <figure class="bpt-video-slot">
-            <div class="bpt-video-placeholder">TODO: Patient video 1 — URL and signed media release needed.</div>
-            <figcaption>Patient video 1</figcaption>
-          </figure>
-          <figure class="bpt-video-slot">
-            <div class="bpt-video-placeholder">TODO: Patient video 2 — URL and signed media release needed.</div>
-            <figcaption>Patient video 2</figcaption>
-          </figure>
-          <figure class="bpt-video-slot">
-            <div class="bpt-video-placeholder">TODO: Patient video 3 — URL and signed media release needed.</div>
-            <figcaption>Patient video 3</figcaption>
-          </figure>
-        </div>
+        <p>More to come.</p>
       </div>
     </section>
 
@@ -314,9 +298,6 @@
         <p class="section-subtitle">
           Real stories from patients who trusted Bridgeford Physical Therapy with their recovery.
         </p>
-        <!-- TODO: A Google review URL was not supplied. Do not add a review button until Mitchell confirms the link. -->
-        <p class="bpt-todo">TODO: Google review link needed from Mitchell.</p>
-
         <div class="testimonial-grid">
           <article class="testimonial-card">
             <p class="testimonial-text">"I came in with constant low back pain that kept me from golfing. Within a few
@@ -383,6 +364,9 @@
             <p class="testimonial-rating">★★★★★</p>
           </article>
         </div>
+        <div class="bpt-section-actions">
+          <a class="btn btn-secondary" href="https://g.page/r/Ccp4tlfOziCqEAE/review" target="_blank" rel="noopener">Leave us a Google review</a>
+        </div>
       </div>
     </section>
 
@@ -398,57 +382,8 @@
             <p>One-hour, one-on-one physical therapy session.</p>
             <a class="btn btn-secondary" href="https://bridgefordpt.janeapp.com" target="_blank" rel="noopener">Book an Appointment</a>
           </article>
-          <article class="bpt-price-card">
-            <h3>6-Session Package</h3>
-            <!-- TODO: Mitchell needs to confirm the 6-session package price and terms. -->
-            <p class="bpt-price bpt-price-todo">TODO: Package price</p>
-            <p class="bpt-todo">TODO: Package terms needed from Mitchell.</p>
-            <a class="btn btn-secondary" href="https://bridgefordpt.janeapp.com" target="_blank" rel="noopener">Book an Appointment</a>
-          </article>
-          <article class="bpt-price-card">
-            <h3>10-Session Package</h3>
-            <!-- TODO: Mitchell needs to confirm the 10-session package price and terms. -->
-            <p class="bpt-price bpt-price-todo">TODO: Package price</p>
-            <p class="bpt-todo">TODO: Package terms needed from Mitchell.</p>
-            <a class="btn btn-secondary" href="https://bridgefordpt.janeapp.com" target="_blank" rel="noopener">Book an Appointment</a>
-          </article>
-          <article class="bpt-price-card bpt-membership-card">
-            <h3>Steady Strength</h3>
-            <!-- TODO: Mitchell needs to confirm the Steady Strength monthly price, visit frequency, and terms. -->
-            <p class="bpt-price bpt-price-todo">TODO: Monthly price</p>
-            <p class="bpt-todo">TODO: Visit frequency and membership terms needed from Mitchell.</p>
-            <a class="btn btn-secondary" href="https://bridgefordpt.janeapp.com" target="_blank" rel="noopener">Book an Appointment</a>
-          </article>
-          <article class="bpt-price-card bpt-membership-card">
-            <h3>Full Recovery</h3>
-            <!-- TODO: Mitchell needs to confirm the Full Recovery monthly price, visit frequency, and terms. -->
-            <p class="bpt-price bpt-price-todo">TODO: Monthly price</p>
-            <p class="bpt-todo">TODO: Visit frequency and membership terms needed from Mitchell.</p>
-            <a class="btn btn-secondary" href="https://bridgefordpt.janeapp.com" target="_blank" rel="noopener">Book an Appointment</a>
-          </article>
-          <article class="bpt-price-card bpt-membership-card bpt-future-membership">
-            <h3>4x/Week Membership</h3>
-            <!-- TODO: Mitchell needs to supply the 4x/week membership price and terms. -->
-            <p class="bpt-price bpt-price-todo">TODO: Price needed from Mitchell.</p>
-            <p class="bpt-todo">TODO: Membership terms needed from Mitchell.</p>
-          </article>
         </div>
-
-        <h3 class="bpt-savings-heading">See how your options compare</h3>
-        <div class="bpt-table-scroll" tabindex="0" role="region" aria-label="Pricing comparison; scroll horizontally on small screens">
-          <table class="bpt-savings-table">
-            <thead><tr><th scope="col">Option</th><th scope="col">Visits</th><th scope="col">Price</th><th scope="col">Savings vs. single sessions</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Single session</th><td>1</td><td>$150</td><td>—</td></tr>
-              <!-- TODO: Mitchell needs to confirm package prices, membership prices, visit counts, and savings versus a single session. -->
-              <tr><th scope="row">6-session package</th><td>6</td><td><span class="bpt-todo">TODO: Package price</span></td><td><span class="bpt-todo">TODO: Savings</span></td></tr>
-              <tr><th scope="row">10-session package</th><td>10</td><td><span class="bpt-todo">TODO: Package price</span></td><td><span class="bpt-todo">TODO: Savings</span></td></tr>
-              <tr><th scope="row">Steady Strength</th><td><span class="bpt-todo">TODO: Visits per month</span></td><td><span class="bpt-todo">TODO: Monthly price</span></td><td><span class="bpt-todo">TODO: Savings</span></td></tr>
-              <tr><th scope="row">Full Recovery</th><td><span class="bpt-todo">TODO: Visits per month</span></td><td><span class="bpt-todo">TODO: Monthly price</span></td><td><span class="bpt-todo">TODO: Savings</span></td></tr>
-              <tr><th scope="row">4x/Week Membership</th><td>4 per week</td><td><span class="bpt-todo">TODO: Price</span></td><td><span class="bpt-todo">TODO: Savings</span></td></tr>
-            </tbody>
-          </table>
-        </div>
+        <p class="bpt-section-intro">6-session and 10-session packages are available. Memberships are available.</p>
 
         <aside class="bpt-pricing-gift" aria-label="Gift cards">
           <div><h3>Give the gift of feeling great</h3><p>Gift cards are $150, good for one 1-hour session of any service.</p></div>
@@ -457,9 +392,8 @@
 
         <div id="payment-options" class="bpt-pricing-payment">
           <h3>Payment Options</h3>
-          <p class="payment-intro">We accept CareCredit to help make your care more affordable. HSA/FSA cards accepted.</p>
+          <p class="payment-intro">We do not accept insurance. We accept all forms of out-of-pocket payment, as well as HSA, FSA, and CareCredit.</p>
           <!-- TODO: No CareCredit apply URL is in the repository. Keep the provider widget, and add an Apply button only after Mitchell supplies the provider link. -->
-          <p class="bpt-todo">TODO: CareCredit apply link needed before an Apply button can be added.</p>
           <div id="care-credit-widget" class="care-credit-widget">
             <script>
               var syfWidgetObject = {};
@@ -502,7 +436,7 @@
               <i class="fa-solid fa-car"></i>
               <div>
                 <h3>Mobile PT Model</h3>
-                <p>We come to you anywhere in the greater Minneapolis area (home, office, gym).</p>
+                <p>We come to you in the Twin Cities area (home, office, gym).</p>
               </div>
             </div>
 
@@ -510,10 +444,7 @@
               <i class="fa-solid fa-map-location-dot"></i>
               <div>
                 <h3>Service Coverage</h3>
-                <p>Serving Minneapolis, St. Paul, and surrounding metro communities.</p>
-                <!-- TODO: Mitchell needs to confirm the mobile town list and the travel fee. Do not publish a fee until he does. -->
-                <p class="bpt-todo">TODO: Town list needed from Mitchell.</p>
-                <p class="bpt-todo">TODO: Travel fee needed from Mitchell.</p>
+                <p>Mobile visits are available in the Twin Cities area.</p>
               </div>
             </div>
 
@@ -521,9 +452,8 @@
               <i class="fa-regular fa-clock"></i>
               <div>
                 <h3>Hours</h3>
-                <!-- TODO: Clinic hours needed from Mitchell. Do not publish guessed hours. -->
-                <p class="bpt-todo">TODO: Hours needed from Mitchell.</p>
-                <p>F45 members: walk-ins welcome.</p>
+                <p>Monday–Friday, 7:00 AM–7:00 PM<br>
+                  Saturday, 8:00 AM–12:00 PM</p>
               </div>
             </div>
 
@@ -544,14 +474,11 @@
         <div class="bpt-faq-list">
           <details open>
             <summary>Do I need a referral?</summary>
-            <!-- TODO: Mitchell needs to confirm referral requirements. -->
-            <p class="bpt-todo">TODO: Referral requirements needed from Mitchell.</p>
+            <p>No referral is needed.</p>
           </details>
           <details>
             <summary>Do you take insurance?</summary>
-            <!-- TODO: Mitchell needs to confirm final insurance wording. Do not describe the practice as cash-based or out of network until he does. -->
-            <p class="bpt-todo">TODO: Insurance wording needed from Mitchell.</p>
-            <p>CareCredit and HSA/FSA cards are accepted.</p>
+            <p>We do not accept insurance. We accept all forms of out-of-pocket payment, as well as HSA, FSA, and CareCredit.</p>
           </details>
           <details>
             <summary>What should I wear?</summary>
@@ -562,10 +489,10 @@
             <p>Sessions are one hour and one-on-one with a Doctor of Physical Therapy.</p>
           </details>
           <details>
-            <summary>What's your cancellation policy?</summary>
-            <!-- TODO: Mitchell needs to confirm the cancellation policy and any fee. -->
-            <p class="bpt-todo">TODO: Cancellation policy and fee needed from Mitchell.</p>
+            <summary>Do you offer a 15-minute call?</summary>
+            <p>Yes. Call <a href="tel:+16125476958">(612) 547-6958</a> for a free 15-minute discovery call.</p>
           </details>
+
         </div>
         <div class="bpt-faq-contact">
           <h3>Still have a question?</h3>
@@ -579,25 +506,9 @@
       <div class="container">
         <h2 id="ask-heading">Ask the Doctor</h2>
         <p>Please don't include detailed medical information. I'll follow up personally.</p>
-        <!-- TODO: No form endpoint is configured to deliver submissions to bridgefordpt@gmail.com. Do not enable send until a real handler is set. -->
-        <form class="bpt-ask-form" action="#" method="post" aria-describedby="ask-endpoint-note">
-          <div class="bpt-field">
-            <label for="ask-name">Name</label>
-            <input id="ask-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="bpt-field">
-            <label for="ask-contact">Email or phone</label>
-            <input id="ask-contact" name="contact" type="text" autocomplete="on" required>
-          </div>
-          <div class="bpt-field">
-            <label for="ask-message">Message</label>
-            <textarea id="ask-message" name="message" rows="5" required></textarea>
-          </div>
-          <p id="ask-endpoint-note" class="bpt-todo">TODO: Form endpoint needed. This form does not send messages yet.</p>
-          <button type="submit" class="btn btn-secondary" disabled>Send</button>
-        </form>
-        <!-- TODO: Google Voice number for Dr. Mitchell Bridgeford was not supplied. Add a Text Dr. Bridgeford link only after he confirms it. -->
-        <p class="bpt-todo">TODO: Text Dr. Bridgeford link needs his Google Voice number.</p>
+        <div class="bpt-section-actions">
+          <a class="btn btn-secondary" href="sms:+16125476958">Text Dr. Mitchell Bridgeford</a>
+        </div>
       </div>
     </section>
 
@@ -608,12 +519,15 @@
         <div class="contact-content-simple">
           <div class="contact-info-center">
             <p>Ready to start your recovery? We're here to help.</p>
+            <p>A free 15-minute discovery call is available. Call <a href="tel:+16125476958">(612) 547-6958</a>.</p>
             <div class="contact-methods-center">
               <a href="https://maps.google.com/?q=3900+Vinewood+Ln+N,+Suite+11,+Plymouth,+MN+55441" class="contact-link"
                 target="_blank" rel="noopener" aria-label="Directions to Bridgeford Physical Therapy, located inside F45 Training in Plymouth">📍 Located inside F45 Training in Plymouth, 3900 Vinewood Ln N, Suite 11,
                 Plymouth, MN 55441</a>
               <a href="tel:+16125476958" class="contact-link"
                 aria-label="Call Bridgeford Physical Therapy at (612) 547-6958">📞 (612) 547-6958</a>
+              <a href="sms:+16125476958" class="contact-link"
+                aria-label="Text Dr. Mitchell Bridgeford at (612) 547-6958">💬 Text (612) 547-6958</a>
               <a href="mailto:bridgefordpt@gmail.com" class="contact-link"
                 aria-label="Email Bridgeford Physical Therapy">✉️ bridgefordpt@gmail.com</a>
             </div>
@@ -640,12 +554,7 @@
           <a href="https://www.facebook.com/profile.php?id=61584429533493" target="_blank" rel="noopener"
             aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
         </div>
-        <div class="bpt-instagram-placeholder">
-          <!-- TODO: Instagram feed embed needs a confirmed method. Do not insert a fake feed. Profile link above is the live account. -->
-          <p class="bpt-todo">TODO: Instagram feed is not connected.</p>
-        </div>
-        <!-- TODO: Newsletter signup needs a working submission destination. Do not show a name and email form until that handler exists. -->
-        <p class="bpt-todo">TODO: Newsletter signup is not available until a submission service is configured.</p>
+
       </div>
       <p class="copyright">&copy; 2026 Bridgeford Physical Therapy. All rights reserved.</p>
       <p class="credit">Made by <a href="https://yegorcreative.com" target="_blank" rel="noopener">Yegor</a></p>

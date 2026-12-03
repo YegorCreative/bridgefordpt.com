@@ -1113,7 +1113,7 @@ footer {
 
 .bpt-pricing-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 420px);
     gap: 20px;
 }
 
@@ -1272,7 +1272,7 @@ footer {
 
 @media (max-width: 900px) {
     .bpt-pricing-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 420px);
     }
 }
 
@@ -1712,5 +1712,24 @@ summary:focus-visible {
 @media (max-width: 600px) {
     #payment-options.bpt-pricing-payment {
         padding: 24px 0 0;
+    }
+}
+
+/* Repeated after the desktop padding so the shared mobile spacing still applies. */
+@media (max-width: 768px) {
+    #benefits,
+    #patient-videos,
+    #pricing,
+    #faq,
+    #ask-the-doctor {
+        padding: 50px 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    #benefits,
+    #pricing,
+    #faq {
+        padding: 50px 16px;
     }
 }
